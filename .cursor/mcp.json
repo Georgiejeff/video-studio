@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "video-studio": {
+      "command": "python",
+      "args": ["${workspaceFolder}/mcp_server.py"]
+    },
+    "tripo": {
+      "url": "https://msapi.tripo3d.ai/mcp"
+    }
+  }
+}
